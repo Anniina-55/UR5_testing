@@ -1,0 +1,11 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Private configuration
+config.py
+RaspberryPi/.env
+
+# Virtual environment
+venv/
